@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=1200&color=00F79E&center=true&vCenter=true&width=640&lines=I+build+things+I+actually+use;Shipped+a+desktop+app+to+the+Microsoft+Store;Wrote+my+own+programming+language+(285+tests);Building+explainable+AI+for+disaster+response" alt="I build things I actually use" />
 
-<a href="https://divyanshgarg3105.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00F79E?style=for-the-badge&logo=netlify&logoColor=black" alt="Portfolio" /></a>
+<a href="https://divyanshgarg.dev/"><img src="https://img.shields.io/badge/Portfolio-00F79E?style=for-the-badge&logo=netlify&logoColor=black" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/divyanshgarg3105"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:divyanshgarg3105@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Meerut%2C%20India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Meerut, India" />
@@ -170,7 +170,7 @@ I'm looking for **internships and full-stack roles**, and I'm always happy to ta
 
 <div align="center">
 
-<a href="https://divyanshgarg3105.netlify.app/"><img src="https://img.shields.io/badge/Explore_Portfolio-00F79E?style=for-the-badge&logo=netlify&logoColor=black" alt="Explore Portfolio" /></a>
+<a href="https://divyanshgarg.dev/"><img src="https://img.shields.io/badge/Explore_Portfolio-00F79E?style=for-the-badge&logo=netlify&logoColor=black" alt="Explore Portfolio" /></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/divyanshgarg3105"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 &nbsp;
